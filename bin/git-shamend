@@ -55,8 +55,7 @@ while [ "$#" -gt 0 ]; do
         PrintGitShamendUsage
         exit 1
       fi
-      SHA_TO_AMEND=$(git rev-parse "$1")
-      if [ ! $? ]; then
+      if ! SHA_TO_AMEND=$(git rev-parse "$1"); then
         echo "ERROR: unparsable revision \"$1\""
         PrintGitShamendUsage
         exit 1
