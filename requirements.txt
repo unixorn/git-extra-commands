@@ -46,7 +46,7 @@ pyrsistent==0.20.0
 python-dateutil==3.0.0
 python-editor==1.0.4
 pytz==2026.6
-PyYAML==6.0.3
+PyYAML==6.0.4
 readchar==4.2.2
 requests==2.34.2
 resolvelib==1.2.1
